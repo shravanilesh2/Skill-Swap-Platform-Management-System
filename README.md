@@ -22,7 +22,7 @@ As a visitor, I want to view the home page so that I can understand the Skill Sw
 - US-02:
 As a new user, I want to register an account so that I can join the platform.
 
--US-03:
+- US-03:
 As a registered user, I want to log in so that I can access my account.
 
 - US-04:
