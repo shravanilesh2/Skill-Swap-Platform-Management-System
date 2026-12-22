@@ -6,7 +6,7 @@ Registraton-login-page
 ## Home Page
 -Registration Login Page
 main
- main
+ 
 
 
 US-1: As a visitor, I want to view the home page so that I can understand the Skill Swap Platform.
