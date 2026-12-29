@@ -1,0 +1,79 @@
+### Definition of Ready (DoR) – Skill Swap Platform
+
+### 1\. User Registration and Login
+
+* Registration requirements should be clearly defined.
+
+* Login functionality should be identified.
+
+* Required user details (name, email, password) should be finalized.
+
+* Validation rules should be defined.
+
+### 2\. Skill Management
+
+* Users should be able to add skills they can teach.
+
+* Users should be able to select skills they want to learn.
+
+* Skill categories should be defined.
+
+* Edit and delete requirements should be clear.
+
+### 3\. Skill Search and Matching
+
+* Search functionality should be planned.
+
+* Skill matching criteria should be defined.
+
+* User profile information should be available.
+
+* Search results should be clearly displayed.
+
+### 4\. Skill Swap Request
+
+* Request sending functionality should be defined.
+
+* Accept and reject options should be planned.
+
+* Request status should be identified.
+
+* Request notifications should be specified.
+
+### 5\. Communication
+
+* Communication requirements should be finalized.
+
+* Messaging functionality should be defined.
+
+* User communication details should be protected.
+
+### 6\. Rating and Feedback
+
+* Rating system requirements should be defined.
+
+* Feedback form should be designed.
+
+* Rating calculation method should be decided.
+
+### 7\. Admin Module
+
+* Admin login requirements should be defined.
+
+* User management functionality should be identified.
+
+* Admin permissions should be specified.
+
+* Content management requirements should be clear.
+
+### 8\. Technical Requirements
+
+* Programming language and technology should be selected.
+
+* Database structure should be designed.
+
+* UI design should be prepared.
+
+* Development tasks should be clearly assigned.
+
+* Required resources should be available.
