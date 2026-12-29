@@ -56,7 +56,7 @@ Users should be able to add skills they want to learn.
 Users should be able to edit or delete their skills.
 Skills should be displayed on the user's profile.
 
-## skill Search and Matching
+- skill Search and Matching
 
 users should be able to search for available skills
 The system should display users who offer the required skills.
