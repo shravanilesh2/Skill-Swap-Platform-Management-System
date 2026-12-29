@@ -93,5 +93,6 @@ The platform should be user-friendly.
 The system should protect user information.
 The platform should work on mobile and desktop devices.
 The system should respond quickly to user actions.
-Final Acceptance: The project will be accep
+Final Acceptance: The project will be accept.
+ 
 
